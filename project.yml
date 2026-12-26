@@ -53,6 +53,8 @@ targets:
         buildPhase: resources
       - path: Resources/ja.lproj
         buildPhase: resources
+      - path: Resources/zh-Hans.lproj
+        buildPhase: resources
     dependencies:
       - target: NoBudsMusicCore
     settings:
@@ -82,6 +84,8 @@ targets:
       - path: Resources/en.lproj
         buildPhase: resources
       - path: Resources/ja.lproj
+        buildPhase: resources
+      - path: Resources/zh-Hans.lproj
         buildPhase: resources
     settings:
       base:

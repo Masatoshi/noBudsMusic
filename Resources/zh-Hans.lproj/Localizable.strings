@@ -1,0 +1,14 @@
+/* Menu bar */
+"menu.block" = "阻止 Music.app 自动启动";
+"menu.showInMenuBar" = "在菜单栏中显示";
+"menu.launchAtLogin" = "登录时打开";
+"menu.quit" = "退出";
+
+/* Help text */
+"help.showInMenuBar" = "隐藏后 App 会继续运行。再次打开 App 即可恢复图标。";
+
+/* Tooltip on the main toggle */
+"help.block" = "成为「正在播放」的目标，让 macOS 有地方发送播放/暂停指令。指令会转发给实际正在播放的 App。";
+
+/* Shown in Control Center while this app is the Now Playing destination */
+"nowPlaying.title" = "正在阻止 Music.app 自动启动";
